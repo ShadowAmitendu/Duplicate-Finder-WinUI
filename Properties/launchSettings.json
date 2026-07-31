@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DupeGuruWinUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "DupeGuruWinUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
